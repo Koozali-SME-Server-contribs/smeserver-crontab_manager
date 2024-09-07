@@ -1,0 +1,234 @@
+<lexicon lang="da">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Crontab manager</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+            <trans><![CDATA[ <p> I dette panel kan du tilføje, ændre eller slette crontab jobs </p> ]]></trans>
+    </entry>
+    <entry>
+	<base>ADD</base>
+	<trans>Tilføj en ny crontab</trans>
+    </entry>
+    <entry>
+        <base>BUTTON_LABEL_DISPLAY</base>
+        <trans>Ny visning</trans>
+    </entry>
+    <entry>
+        <base>ALL</base>
+        <trans>Alle data</trans>
+    </entry>
+    <entry>
+        <base>USERS</base>
+        <trans>Brugerdata</trans>
+    </entry>
+    <entry>
+        <base>MINUTE</base>
+        <trans>Minutter</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE</base>
+	<trans>Hvert minut</trans>
+    </entry>
+    <entry>
+        <base>HOURS</base>
+        <trans>Timer</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOURS</base>
+        <trans>Hver time</trans>
+    </entry>
+    <entry>
+        <base>DAY</base>
+        <trans>Dag</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY</base>
+        <trans>Hver dag</trans>
+    </entry>
+    <entry>
+        <base>MONTH</base>
+        <trans>Måned</trans>
+    </entry>
+    <entry>
+        <base>DAY_WEEK</base>
+        <trans>Ugedag</trans>
+    </entry>
+    <entry>
+	<base>USER_RUN_CRON</base>
+      	<trans>Bruger</trans>
+    </entry>
+    <entry>
+        <base>COMMAND</base>
+        <trans>Kommando</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_TEXT</base>
+	<trans>Hvert minut</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_TEXT</base>
+        <trans>Hver time</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_TEXT</base>
+        <trans>Hver dag</trans>
+    </entry>
+    <entry>
+        <base>EVERY_MONTH_TEXT</base>
+        <trans>Hver måned</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_OF_WEEK</base>
+        <trans>Hver dag i ugen</trans>
+    </entry>
+    <entry>
+        <base>MONDAY</base>
+        <trans>Mandag</trans>
+    </entry>
+    <entry>
+        <base>TUESDAY</base>
+        <trans>Tirsdag</trans>
+    </entry>
+    <entry>
+        <base>WEDNESDAY</base>
+        <trans>Onsdag</trans>
+    </entry>
+    <entry>
+        <base>THURSDAY</base>                 
+        <trans>Torsdag</trans>            
+    </entry>
+    <entry>
+        <base>FRIDAY</base>                 
+        <trans>Fredag</trans>            
+    </entry>
+    <entry>
+        <base>SATERDAY</base>                 
+        <trans>Lørdag</trans>            
+    </entry>
+    <entry>
+        <base>SUNDAY</base>                 
+        <trans>Søndag</trans>            
+    </entry>
+    <entry> 
+        <base>JANUARY</base>
+        <trans>januar</trans>
+    </entry>
+    <entry> 
+        <base>FEBRUARY</base>
+        <trans>februar</trans>
+    </entry>
+    <entry> 
+        <base>MARCH</base>
+        <trans>marts</trans>
+    </entry>
+    <entry> 
+        <base>APRIL</base>
+        <trans>april</trans>
+    </entry>
+    <entry> 
+        <base>MAY</base>
+        <trans>maj</trans>
+    </entry>
+    <entry> 
+        <base>JUNE</base>
+        <trans>juni</trans>
+    </entry>
+    <entry> 
+        <base>JULY</base>
+        <trans>juli</trans>
+    </entry>
+    <entry> 
+        <base>AUGUST</base>
+        <trans>august</trans>
+    </entry>
+    <entry> 
+        <base>SEPTEMBER</base>
+        <trans>september</trans>
+    </entry>
+    <entry> 
+        <base>OCTOBER</base>
+        <trans>oktober</trans>
+    </entry>
+    <entry> 
+        <base>NOVEMBER</base>
+        <trans>november</trans>
+    </entry>
+    <entry> 
+        <base>DECEMBER</base>
+        <trans>december</trans>
+    </entry>
+    <entry>
+	<base>CHANGE</base>
+	<trans>Ændre</trans>
+    </entry>
+    <entry>
+	<base>DELETE</base>
+	<trans>Slet</trans>
+    </entry>
+    <entry>
+        <base>MINUTE_LABEL</base>
+        <trans><![CDATA[ minutter:<br> '0' er det første minut, f.eks. 2.00 i modsætning til '1' som er 2.01<br> BEMÆRK: Du SKAL vælge en værdi her, med mindre du ønsker at cron skal køre HVERT ENESTE MINUT! ]]></trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_LABEL</base>
+	<trans>vælg hvert minut</trans>
+    </entry>
+    <entry>
+	<base>HOUR_LABEL</base>
+	<trans><![CDATA[ timer:<br> '0' er midnat, '12' er middag og '22' er kl. 10 om aftenen ]]></trans>
+    </entry>
+    <entry>
+        <base>DAY_LABEL</base>
+        <trans><![CDATA[ day:<br> Vælg om du ønsker at køre cron alle dage, hvor x'te dag eller den x'te dag i måneden. Ud over alt vælge en værdi her, <br> kan du også vælge en dag i ugen i feltet længere nede, og så vil cron køre på alle de dage du væger her og der. ]]></trans>
+    </entry>
+    <entry>
+        <base>MONTH_LABEL</base>
+        <trans>måned:</trans>
+    </entry>
+    <entry>
+        <base>DAYWEEK_LABEL</base>
+        <trans><![CDATA[ dag i ugen: <br> Vælg den dag i ugen hvis du ønsker at afvikle scriptet på bestemte dage, f.eks. hver mandag. Hvis du har indsat værdier <br> 'dag' feltet foroven, så vil kommandoen blive afviklet både på den xx'te i måneden OG den/de dag/dage i ugen du har valgt her ]]></trans>
+    </entry>
+    <entry>
+	<base>COMMAND_LABEL</base>
+	<trans><![CDATA[ kommando som skal afvikles:<br> Indtast den kommando som du ønsker skal afvikles. Det kan enten være stien til et script, eller en 'speciel' kommando. Hvis du ikke kender serverstien til filen/scriptet, så tilgå serveren via SSH eller telnet og naviger til den mappe hvor filen er. Indtast 'pwd' i prompten, og du vil få serverstien til den mappe hvor du står. Tilføj filnavnet til enden af serverstien, og det er hvad du skal bruge ovenfor. <br> Du kan indtaste en kommando direkte i stedet for at pege på et script.<br> <br> eksempler på indtastninger i dette felt:<br> /home/myaccount/backup.cgi<br> perl /home/myaccount/backup.cgi<br> php /home/myaccount/clean_database.php<br> /home/myaccount/clean_database.php<br> /home/myaccount/monitor.sh<br> touch /tmp/file.lock<br> cp -Rfpud /home/myaccount /backup/myaccount/ ]]></trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_LABEL</base>
+        <trans>vælg hvert minut</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_LABEL</base>
+        <trans>vælg alle dage</trans>
+    </entry>
+    <entry>
+	<base>MOD_CRON_ENTRY</base>
+	<trans>Opret eller ændr en crontab</trans>
+    </entry>
+    <entry>
+	<base>SAVE</base>
+	<trans>Gem</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_MODIFY_CRON_ENTRY</base>
+	<trans>Crontab er opdateret</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_CREATE_CRON_ENTRY</base>
+	<trans>Der er oprettet en ny crontab</trans>
+    </entry>
+    <entry>
+	<base>REMOVE</base>
+	<trans>Slet</trans>
+    </entry>
+    <entry>
+        <base>DELETE_CRON_ENTRY</base>
+        <trans><![CDATA[ Slet en crontab<br><br><strong>Er du sikker på, at du vil slette denne crontab???</strong> ]]></trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_DELETE_CRON_ENTRY</base>
+	<trans>Crontab er slettet</trans>
+    </entry>
+</lexicon>

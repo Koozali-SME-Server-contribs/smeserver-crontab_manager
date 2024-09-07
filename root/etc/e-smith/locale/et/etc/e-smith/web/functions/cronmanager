@@ -1,0 +1,234 @@
+<lexicon lang="et">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Crontab haldus</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+            <trans><![CDATA[ <p> This panel simply permit to add modify or delete crontab task </p> ]]></trans>
+    </entry>
+    <entry>
+	<base>ADD</base>
+	<trans>Lisa uus crontab</trans>
+    </entry>
+    <entry>
+        <base>BUTTON_LABEL_DISPLAY</base>
+        <trans>New Display</trans>
+    </entry>
+    <entry>
+        <base>ALL</base>
+        <trans>Kõik kirjed</trans>
+    </entry>
+    <entry>
+        <base>USERS</base>
+        <trans>Kasutajate kirjed</trans>
+    </entry>
+    <entry>
+        <base>MINUTE</base>
+        <trans>Minutid</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE</base>
+	<trans>Iga minut</trans>
+    </entry>
+    <entry>
+        <base>HOURS</base>
+        <trans>Tunnid</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOURS</base>
+        <trans>Iga tunni järel</trans>
+    </entry>
+    <entry>
+        <base>DAY</base>
+        <trans>Päev</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY</base>
+        <trans>Iga päev</trans>
+    </entry>
+    <entry>
+        <base>MONTH</base>
+        <trans>Kuu</trans>
+    </entry>
+    <entry>
+        <base>DAY_WEEK</base>
+        <trans>Päev nädalas</trans>
+    </entry>
+    <entry>
+	<base>USER_RUN_CRON</base>
+      	<trans>Kasutaja</trans>
+    </entry>
+    <entry>
+        <base>COMMAND</base>
+        <trans>Käsk</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_TEXT</base>
+	<trans>Iga minut</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_TEXT</base>
+        <trans>Iga tunni järel</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_TEXT</base>
+        <trans>Iga päev</trans>
+    </entry>
+    <entry>
+        <base>EVERY_MONTH_TEXT</base>
+        <trans>Iga akuu</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_OF_WEEK</base>
+        <trans>Iga nädalapäev</trans>
+    </entry>
+    <entry>
+        <base>MONDAY</base>
+        <trans>Esmaspäev</trans>
+    </entry>
+    <entry>
+        <base>TUESDAY</base>
+        <trans>Teisipäev</trans>
+    </entry>
+    <entry>
+        <base>WEDNESDAY</base>
+        <trans>Kolmapäev</trans>
+    </entry>
+    <entry>
+        <base>THURSDAY</base>                 
+        <trans>Teisipäev</trans>            
+    </entry>
+    <entry>
+        <base>FRIDAY</base>                 
+        <trans>Reede</trans>            
+    </entry>
+    <entry>
+        <base>SATERDAY</base>                 
+        <trans>Laupäev</trans>            
+    </entry>
+    <entry>
+        <base>SUNDAY</base>                 
+        <trans>Pühapäev</trans>            
+    </entry>
+    <entry> 
+        <base>JANUARY</base>
+        <trans>jaanuar</trans>
+    </entry>
+    <entry> 
+        <base>FEBRUARY</base>
+        <trans>veebruar</trans>
+    </entry>
+    <entry> 
+        <base>MARCH</base>
+        <trans>märts</trans>
+    </entry>
+    <entry> 
+        <base>APRIL</base>
+        <trans>aprill</trans>
+    </entry>
+    <entry> 
+        <base>MAY</base>
+        <trans>mai</trans>
+    </entry>
+    <entry> 
+        <base>JUNE</base>
+        <trans>juuni</trans>
+    </entry>
+    <entry> 
+        <base>JULY</base>
+        <trans>juuli</trans>
+    </entry>
+    <entry> 
+        <base>AUGUST</base>
+        <trans>august</trans>
+    </entry>
+    <entry> 
+        <base>SEPTEMBER</base>
+        <trans>september</trans>
+    </entry>
+    <entry> 
+        <base>OCTOBER</base>
+        <trans>oktoober</trans>
+    </entry>
+    <entry> 
+        <base>NOVEMBER</base>
+        <trans>november</trans>
+    </entry>
+    <entry> 
+        <base>DECEMBER</base>
+        <trans>detsember</trans>
+    </entry>
+    <entry>
+	<base>CHANGE</base>
+	<trans>Muuda</trans>
+    </entry>
+    <entry>
+	<base>DELETE</base>
+	<trans>Kustuta</trans>
+    </entry>
+    <entry>
+        <base>MINUTE_LABEL</base>
+        <trans><![CDATA[ minutit:<br> '0' on esimene minut, ie 2.00 as opposed to '1' being 2.01<br> NOTE: you MUST choose a minute here if you do not want the cron to run EVERY MINUTE! ]]></trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_LABEL</base>
+	<trans>vali iga minut</trans>
+    </entry>
+    <entry>
+	<base>HOUR_LABEL</base>
+	<trans><![CDATA[ hours:<br> '0' is midnight, ie 12.00 am as opposed to '1' being 1.00 am '22' is 10pm ]]></trans>
+    </entry>
+    <entry>
+        <base>DAY_LABEL</base>
+        <trans><![CDATA[ day:<br> Choose whether you want the cron to run every day, every x days or the xth day of the month. As well as choosing a value here, <br> you can choose a day of the week in the field further down and it will run on both that day and the days you select here. ]]></trans>
+    </entry>
+    <entry>
+        <base>MONTH_LABEL</base>
+        <trans>kuu:</trans>
+    </entry>
+    <entry>
+        <base>DAYWEEK_LABEL</base>
+        <trans><![CDATA[ day of week:<br> Choose the day of week if you wish to run the script on certain days, ie every Monday. If you have selected values in the <br> 'days' field above, the command will run on both the xx day of the month as chosen, AND the day/days of the week you choose here ]]></trans>
+    </entry>
+    <entry>
+	<base>COMMAND_LABEL</base>
+	<trans><![CDATA[ command to be executed:<br> Enter the command which you want to run. This can either be a path to a script, or a 'special' command. If you're not sure of the server path to a file/script, SSH or telnet into your server and navigate to the directory where the file is. Type 'pwd' at the command line, this will tell you the server path to the directory where the script is. Add the file name to the end of this, and that's what you use above.<br> You can enter a command directly instead of having this entry point to a script.<br> <br> examples of entries in this field:<br> /home/myaccount/backup.cgi<br> perl /home/myaccount/backup.cgi<br> php /home/myaccount/clean_database.php<br> /home/myaccount/clean_database.php<br> /home/myaccount/monitor.sh<br> touch /tmp/file.lock<br> cp -Rfpud /home/myaccount /backup/myaccount/ ]]></trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_LABEL</base>
+        <trans>vali iga tund</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_LABEL</base>
+        <trans>vali iga päev</trans>
+    </entry>
+    <entry>
+	<base>MOD_CRON_ENTRY</base>
+	<trans>Lisa või muuda crontab-e</trans>
+    </entry>
+    <entry>
+	<base>SAVE</base>
+	<trans>Salvesta</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_MODIFY_CRON_ENTRY</base>
+	<trans>Crontab edukalt uuendatud</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_CREATE_CRON_ENTRY</base>
+	<trans>Uus crontab edukalt loodud</trans>
+    </entry>
+    <entry>
+	<base>REMOVE</base>
+	<trans>Kustuta</trans>
+    </entry>
+    <entry>
+        <base>DELETE_CRON_ENTRY</base>
+        <trans><![CDATA[ Kustuta crontab<br><br><Oled kindel, et tahad kustutada selle crontab-i???</strong> ]]></trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_DELETE_CRON_ENTRY</base>
+	<trans>Crontab edukalt kustutatud</trans>
+    </entry>
+</lexicon>

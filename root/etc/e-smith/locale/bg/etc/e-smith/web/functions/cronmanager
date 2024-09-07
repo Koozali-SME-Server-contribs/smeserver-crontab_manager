@@ -1,0 +1,234 @@
+<lexicon lang="bg">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Управление на crontab</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+            <trans><![CDATA[ <p> Този панел позволява да добавяте, променяте и изтривате задачи в crontab</p> ]]></trans>
+    </entry>
+    <entry>
+	<base>ADD</base>
+	<trans>Добави нов crontab</trans>
+    </entry>
+    <entry>
+        <base>BUTTON_LABEL_DISPLAY</base>
+        <trans>Ново показване</trans>
+    </entry>
+    <entry>
+        <base>ALL</base>
+        <trans>Всички записи</trans>
+    </entry>
+    <entry>
+        <base>USERS</base>
+        <trans>Потребителски записи</trans>
+    </entry>
+    <entry>
+        <base>MINUTE</base>
+        <trans>Минути</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE</base>
+	<trans>Всяка минута</trans>
+    </entry>
+    <entry>
+        <base>HOURS</base>
+        <trans>Часове</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOURS</base>
+        <trans>Всеки час</trans>
+    </entry>
+    <entry>
+        <base>DAY</base>
+        <trans>Ден</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY</base>
+        <trans>Всеки ден</trans>
+    </entry>
+    <entry>
+        <base>MONTH</base>
+        <trans>Месец</trans>
+    </entry>
+    <entry>
+        <base>DAY_WEEK</base>
+        <trans>Ден от седмицата</trans>
+    </entry>
+    <entry>
+	<base>USER_RUN_CRON</base>
+      	<trans>Потребител</trans>
+    </entry>
+    <entry>
+        <base>COMMAND</base>
+        <trans>Команда</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_TEXT</base>
+	<trans>Всяка минута</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_TEXT</base>
+        <trans>Всеки час</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_TEXT</base>
+        <trans>Всеки ден</trans>
+    </entry>
+    <entry>
+        <base>EVERY_MONTH_TEXT</base>
+        <trans>Всеки месец</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_OF_WEEK</base>
+        <trans>Всеки ден от седмицата</trans>
+    </entry>
+    <entry>
+        <base>MONDAY</base>
+        <trans>Понеделник</trans>
+    </entry>
+    <entry>
+        <base>TUESDAY</base>
+        <trans>Вторник</trans>
+    </entry>
+    <entry>
+        <base>WEDNESDAY</base>
+        <trans>Сряда</trans>
+    </entry>
+    <entry>
+        <base>THURSDAY</base>                 
+        <trans>Четвъртък</trans>            
+    </entry>
+    <entry>
+        <base>FRIDAY</base>                 
+        <trans>Петък</trans>            
+    </entry>
+    <entry>
+        <base>SATERDAY</base>                 
+        <trans>Събота</trans>            
+    </entry>
+    <entry>
+        <base>SUNDAY</base>                 
+        <trans>Неделя</trans>            
+    </entry>
+    <entry> 
+        <base>JANUARY</base>
+        <trans>януари</trans>
+    </entry>
+    <entry> 
+        <base>FEBRUARY</base>
+        <trans>февруари</trans>
+    </entry>
+    <entry> 
+        <base>MARCH</base>
+        <trans>март</trans>
+    </entry>
+    <entry> 
+        <base>APRIL</base>
+        <trans>април</trans>
+    </entry>
+    <entry> 
+        <base>MAY</base>
+        <trans>май</trans>
+    </entry>
+    <entry> 
+        <base>JUNE</base>
+        <trans>юни</trans>
+    </entry>
+    <entry> 
+        <base>JULY</base>
+        <trans>юли</trans>
+    </entry>
+    <entry> 
+        <base>AUGUST</base>
+        <trans>август</trans>
+    </entry>
+    <entry> 
+        <base>SEPTEMBER</base>
+        <trans>септември</trans>
+    </entry>
+    <entry> 
+        <base>OCTOBER</base>
+        <trans>октомври</trans>
+    </entry>
+    <entry> 
+        <base>NOVEMBER</base>
+        <trans>ноември</trans>
+    </entry>
+    <entry> 
+        <base>DECEMBER</base>
+        <trans>декември</trans>
+    </entry>
+    <entry>
+	<base>CHANGE</base>
+	<trans>Промени</trans>
+    </entry>
+    <entry>
+	<base>DELETE</base>
+	<trans>Изтрии</trans>
+    </entry>
+    <entry>
+        <base>MINUTE_LABEL</base>
+        <trans><![CDATA[ минути:<br> '0' е първата минута, т.е. 2.00 противно на '1' е 2.01<br> БЕЛЕЖКА: ТРЯБВА да изберете минута тук, ако не искате a cron да се изпълнява ВСЯКА МИНУТА! ]]></trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_LABEL</base>
+	<trans>изберете всяка минута</trans>
+    </entry>
+    <entry>
+	<base>HOUR_LABEL</base>
+	<trans><![CDATA[ часове:<br> '0' е полунощ]]></trans>
+    </entry>
+    <entry>
+        <base>DAY_LABEL</base>
+        <trans><![CDATA[ day:<br> Изберете дали искате cron да се изпълнява всеки ден, всеки x дни или на x-тия ден от месеца. Както и да изберете стойност тук, <br> можете да изберете ден от седмицата в полето долу и той ще се изпълнява както на този ден, и в дните които сте избрали тук. ]]></trans>
+    </entry>
+    <entry>
+        <base>MONTH_LABEL</base>
+        <trans>месец:</trans>
+    </entry>
+    <entry>
+        <base>DAYWEEK_LABEL</base>
+        <trans><![CDATA[ ден от седмицата:<br> Изберете ден от седмицата ако искате да изпълните script в определени дни, например всеки понеделник. Ако сте избрали стойности в полето <br> 'дни' по-горе, командата ще се изпълни както на xx ден от избрания месец, ТАКА И е деня/дните от седмицата посочени тук]]></trans>
+    </entry>
+    <entry>
+	<base>COMMAND_LABEL</base>
+	<trans><![CDATA[ команда за изпълнение:<br> Въведете команда която искате да изпълните. Това може да е път към скрипт, или 'специална' команда. Ако не сте сигурни за пътя до файла/скрипта на сървъра, направете SSH или telnet до сървъра и отидете до папката, където е файла. Напишете 'pwd' в командния ред, това ще Ви покаже сървърни път до папката, където е скрипта. Добавете името на файла след това, и това използвайте по-горе.<br> Можете да въведете команда направо вместо да входната точка за скрипт.<br> <br> примери за това са:<br> /home/myaccount/backup.cgi<br> perl /home/myaccount/backup.cgi<br> php /home/myaccount/clean_database.php<br> /home/myaccount/clean_database.php<br> /home/myaccount/monitor.sh<br> touch /tmp/file.lock<br> cp -Rfpud /home/myaccount /backup/myaccount/ ]]></trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_LABEL</base>
+        <trans>изберете всеки час</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_LABEL</base>
+        <trans>изберете всеки ден</trans>
+    </entry>
+    <entry>
+	<base>MOD_CRON_ENTRY</base>
+	<trans>Създаване или промяна на елемент в crontab</trans>
+    </entry>
+    <entry>
+	<base>SAVE</base>
+	<trans>Запис</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_MODIFY_CRON_ENTRY</base>
+	<trans>Успешно променен crontab</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_CREATE_CRON_ENTRY</base>
+	<trans>Успешно създаден нов елемент в crontab</trans>
+    </entry>
+    <entry>
+	<base>REMOVE</base>
+	<trans>Изтрии</trans>
+    </entry>
+    <entry>
+        <base>DELETE_CRON_ENTRY</base>
+        <trans><![CDATA[ Изтриване на елемент в crontab<br><br><strong>Сигурни ли сте, че искате да изтриете този елемент в crontab???</strong> ]]></trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_DELETE_CRON_ENTRY</base>
+	<trans>Успешно изтрит елемент в crontab</trans>
+    </entry>
+</lexicon>

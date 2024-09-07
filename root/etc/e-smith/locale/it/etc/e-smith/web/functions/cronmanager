@@ -1,0 +1,234 @@
+<lexicon lang="it">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Crontab Manager</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+            <trans><![CDATA[ <p> Questo pannello permette di aggiungere, modificare o cancellare i task crontab </p> ]]></trans>
+    </entry>
+    <entry>
+	<base>ADD</base>
+	<trans>Aggiungi un nuovo crontab</trans>
+    </entry>
+    <entry>
+        <base>BUTTON_LABEL_DISPLAY</base>
+        <trans>Nuova Visione</trans>
+    </entry>
+    <entry>
+        <base>ALL</base>
+        <trans>Tutti i campi</trans>
+    </entry>
+    <entry>
+        <base>USERS</base>
+        <trans>Campi utente</trans>
+    </entry>
+    <entry>
+        <base>MINUTE</base>
+        <trans>Minuti</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE</base>
+	<trans>Ogni minuto</trans>
+    </entry>
+    <entry>
+        <base>HOURS</base>
+        <trans>Ore</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOURS</base>
+        <trans>Ogni ora</trans>
+    </entry>
+    <entry>
+        <base>DAY</base>
+        <trans>Giorno</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY</base>
+        <trans>Ogni giorno</trans>
+    </entry>
+    <entry>
+        <base>MONTH</base>
+        <trans>Mese</trans>
+    </entry>
+    <entry>
+        <base>DAY_WEEK</base>
+        <trans>Giorno della settimana</trans>
+    </entry>
+    <entry>
+	<base>USER_RUN_CRON</base>
+      	<trans>Utente</trans>
+    </entry>
+    <entry>
+        <base>COMMAND</base>
+        <trans>Comando</trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_TEXT</base>
+	<trans>Ogni minuto</trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_TEXT</base>
+        <trans>Ogni ora</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_TEXT</base>
+        <trans>Ogni giorno</trans>
+    </entry>
+    <entry>
+        <base>EVERY_MONTH_TEXT</base>
+        <trans>Ogni mese</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_OF_WEEK</base>
+        <trans>Ogni giorno della settimana</trans>
+    </entry>
+    <entry>
+        <base>MONDAY</base>
+        <trans>Lunedì</trans>
+    </entry>
+    <entry>
+        <base>TUESDAY</base>
+        <trans>Martedì</trans>
+    </entry>
+    <entry>
+        <base>WEDNESDAY</base>
+        <trans>Mercoledì</trans>
+    </entry>
+    <entry>
+        <base>THURSDAY</base>                 
+        <trans>Giovedì</trans>            
+    </entry>
+    <entry>
+        <base>FRIDAY</base>                 
+        <trans>Venerdì</trans>            
+    </entry>
+    <entry>
+        <base>SATERDAY</base>                 
+        <trans>Sabato</trans>            
+    </entry>
+    <entry>
+        <base>SUNDAY</base>                 
+        <trans>Domenica</trans>            
+    </entry>
+    <entry> 
+        <base>JANUARY</base>
+        <trans>gennaio</trans>
+    </entry>
+    <entry> 
+        <base>FEBRUARY</base>
+        <trans>febbraio</trans>
+    </entry>
+    <entry> 
+        <base>MARCH</base>
+        <trans>marzo</trans>
+    </entry>
+    <entry> 
+        <base>APRIL</base>
+        <trans>aprile</trans>
+    </entry>
+    <entry> 
+        <base>MAY</base>
+        <trans>maggio</trans>
+    </entry>
+    <entry> 
+        <base>JUNE</base>
+        <trans>giugno</trans>
+    </entry>
+    <entry> 
+        <base>JULY</base>
+        <trans>luglio</trans>
+    </entry>
+    <entry> 
+        <base>AUGUST</base>
+        <trans>agosto</trans>
+    </entry>
+    <entry> 
+        <base>SEPTEMBER</base>
+        <trans>settembre</trans>
+    </entry>
+    <entry> 
+        <base>OCTOBER</base>
+        <trans>ottobre</trans>
+    </entry>
+    <entry> 
+        <base>NOVEMBER</base>
+        <trans>novembre</trans>
+    </entry>
+    <entry> 
+        <base>DECEMBER</base>
+        <trans>dicembre</trans>
+    </entry>
+    <entry>
+	<base>CHANGE</base>
+	<trans>Cambia</trans>
+    </entry>
+    <entry>
+	<base>DELETE</base>
+	<trans>Elimina</trans>
+    </entry>
+    <entry>
+        <base>MINUTE_LABEL</base>
+        <trans><![CDATA[ minutes:<br> '0' è il primo minuto, vale a dire 2.00 mentre '1' diventa 2.01<br> NOTA: si DEVE scegliere un minuto altrimenti il cron job verrà eseguito OGNI MINUTO! ]]></trans>
+    </entry>
+    <entry>
+	<base>EVERY_MINUTE_LABEL</base>
+	<trans>scegli ogni minuto</trans>
+    </entry>
+    <entry>
+	<base>HOUR_LABEL</base>
+	<trans><![CDATA[ ore:<br> '0' è mezzanotte, vale a dire 12.00 am mentre '1' corrisponde a 1.00 am e '22' è 10pm ]]></trans>
+    </entry>
+    <entry>
+        <base>DAY_LABEL</base>
+        <trans><![CDATA[ day:<br> Scegliere se si vuole eseguire il cron-job ogni giorno, ogni n giorni o l'n-esimo giorno del mese. Così come si seleziona il valore qui, <br> si può scegliere un giorno della settimana nel campo seguente e il cron-job verrà eseguito in entrambi i giorni selezionati nei due campi. ]]></trans>
+    </entry>
+    <entry>
+        <base>MONTH_LABEL</base>
+        <trans>mese:</trans>
+    </entry>
+    <entry>
+        <base>DAYWEEK_LABEL</base>
+        <trans><![CDATA[ day of week:<br> Scegliere il giorno della settimana se si desidera eseguire lo script in certi giorni, p.e. ogni Mercoledì. Se è stato impostato un valore nel campo <br> 'giorni' sopra riportato, il comando verrà eseguito sia nell'n-eseimo giorno del mese scelto, SIA nel giorno/giorni della settimana selezionati qui ]]></trans>
+    </entry>
+    <entry>
+	<base>COMMAND_LABEL</base>
+	<trans><![CDATA[ comando da eseguire:<br> Inserire il comando che si vuole eseguire. Può essere il percorso ad uno script oppure, oppure un comando 'speciale'. Se non siete sicuri del percorso sul server verlo il file/script, collegatevi con SSH/Telnet al server e navigate alla directory che contiene il file. Digitare 'pwd' sulla linea di comando, per ottenere il percorso al file. Aggiungere il nome del file alla fine, e ciò è quanto dovete inserire nel campo 'comando'.<br> Si può ugualmente inserire direttamente un comando invece di puntare ad uno script.<br> <br> esempi di comandi:<br> /home/myaccount/backup.cgi<br> perl /home/myaccount/backup.cgi<br> php /home/myaccount/clean_database.php<br> /home/myaccount/clean_database.php<br> /home/myaccount/monitor.sh<br> touch /tmp/file.lock<br> cp -Rfpud /home/myaccount /backup/myaccount/ ]]></trans>
+    </entry>
+    <entry>
+        <base>EVERY_HOUR_LABEL</base>
+        <trans>scegliere ogni ora</trans>
+    </entry>
+    <entry>
+        <base>EVERY_DAY_LABEL</base>
+        <trans>scegliere ogni giorno</trans>
+    </entry>
+    <entry>
+	<base>MOD_CRON_ENTRY</base>
+	<trans>Creare o Modificare un comando crontab</trans>
+    </entry>
+    <entry>
+	<base>SAVE</base>
+	<trans>Salva</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_MODIFY_CRON_ENTRY</base>
+	<trans>Crontab aggiornato con successo</trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_CREATE_CRON_ENTRY</base>
+	<trans>Nuova voce crontab creata con successo</trans>
+    </entry>
+    <entry>
+	<base>REMOVE</base>
+	<trans>Elimina</trans>
+    </entry>
+    <entry>
+        <base>DELETE_CRON_ENTRY</base>
+        <trans><![CDATA[ Cancellare una voce crontab<br><br><strong>Siete sicuri di volere cancellare la voce crontab ???</strong> ]]></trans>
+    </entry>
+    <entry>
+	<base>SUCCESSFULLY_DELETE_CRON_ENTRY</base>
+	<trans>Voce crontab cancellata con successo</trans>
+    </entry>
+</lexicon>
