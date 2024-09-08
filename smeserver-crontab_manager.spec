@@ -2,7 +2,7 @@ Summary: sme server crontab maanger
 %define name smeserver-crontab_manager
 Name: %{name}
 %define version 2.4
-%define release 9
+%define release 10
 Version: %{version}
 Release: %{release}%{dist}
 License:   GPL
@@ -12,12 +12,15 @@ Source: %{name}-%{version}.tar.xz
 #Patch1: %{name}-%{version}.patch.yyyymmddnn
 Packager: Ap.Muthu <apmuthu@usa.net>
 BuildRoot: /var/tmp/e-smith-buildroot
-BuildRequires: e-smith-devtools
+BuildRequires: smeserver-devtools
 BuildArchitectures: noarch
-Requires: e-smith-base, e-smith-lib, e-smith >= 4.1
+Requires: smeserver >= 4.1
 AutoReqProv: no
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.4-10.sme
+- Fix e-smith references in smeserver-crontab_manager [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.4-9.sme
 - Roll up patches and move to git repo [SME: 12338]
 
