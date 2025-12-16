@@ -2,7 +2,7 @@ Summary: sme server crontab maanger
 %define name smeserver-crontab_manager
 Name: %{name}
 %define version 2.4
-%define release 11
+%define release 13
 Version: %{version}
 Release: %{release}%{dist}
 License:   GPL
@@ -18,6 +18,12 @@ Requires: smeserver >= 4.1
 AutoReqProv: no
 
 %changelog
+* Sat Dec 13 2025 Brian Read <brianr@koozali.org> 2.4-13.sme
+- Add SM2 panel [SME: 13360]
+
+* Thu Nov 06 2025 Brian Read <brianr@koozali.org> 2.4-12.sme
+- Make sure rpm has .el8.sme in name [SME: 13275]
+
 * Mon Oct 13 2025 Trevor Batley <trevorb@koozali.org> 2.4-11.sme
 - fix dates out of order in changelog
 
