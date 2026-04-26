@@ -8,7 +8,7 @@
 		</pre>
 	% }
 	% my $btn = l('Save');
-	%#$c->param(Selected => undef); #This may need deleting for a params panel - only needed for a table
+	%$c->param(Selected => undef); #This may need deleting for a params panel - only needed for a table
 
 	%= form_for "cronmanageru" => (method => 'POST') => begin
 		% param 'trt' => $cron_data->{trt} unless param 'trt';
@@ -32,7 +32,7 @@
 		<br></span>	</p>
 	
 		<p><span class=label>
-			%=l('cron_EVERY_MINUTE')
+			%=l('cron_EVERY_MINUTE_LABEL')
 		</span><span class=data>
 			% my @every_min_options = [[l('YES') => 'YES'], [l('NO') => 'NO']];
 			% param 'every_min' => $cron_data->{every_min} unless param 'every_min';

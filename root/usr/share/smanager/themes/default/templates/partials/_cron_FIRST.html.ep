@@ -36,11 +36,11 @@
 			<thead class='tabl1'>
 				<tr table-head-row>
 					<th class='sme-border table-head-col table-head-col-MINUTE '><%=l('cron_MINUTE')%></th>
-					<th class='sme-border table-head-col table-head-col-EVERY_MINUTE '><%=l('cron_EVERY_MINUTE')%></th>
+					<th class='sme-border table-head-col table-head-col-EVERY_MINUTE '><%=l('cron_EVERY_MINUTE_LABEL')%></th>
 					<th class='sme-border table-head-col table-head-col-HOURS '><%=l('cron_HOURS')%></th>
-					<th class='sme-border table-head-col table-head-col-EVERY_HOURS '><%=l('cron_EVERY_HOUR')%></th>
+					<th class='sme-border table-head-col table-head-col-EVERY_HOURS '><%=l('cron_EVERY_HOUR_LABEL')%></th>
 					<th class='sme-border table-head-col table-head-col-DAY '><%=l('cron_DAY')%></th>
-					<th class='sme-border table-head-col table-head-col-EVERY_DAY '><%=l('cron_EVERY_DAY')%></th>
+					<th class='sme-border table-head-col table-head-col-EVERY_DAY '><%=l('cron_EVERY_DAY_LABEL')%></th>
 					<th class='sme-border table-head-col table-head-col-MONTH '><%=l('cron_MONTH')%></th>
 					<th class='sme-border table-head-col table-head-col-DAY_WEEK '><%=l('cron_DAY_OF_WEEK')%></th>
 					<th class='sme-border table-head-col table-head-col-USER_RUN_CRON '><%=l('cron_USER_RUN_CRON')%></th>

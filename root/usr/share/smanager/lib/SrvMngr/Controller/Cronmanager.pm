@@ -121,9 +121,9 @@ sub do_update {
     $c->app->log->info($c->log_req);
     
     #for debugging:
-    $c->app->log->debug($c->dumper($c->req->body_params->to_hash));
-	$c->app->log->debug($c->dumper($c->req->query_params->to_hash));
-	$c->app->log->debug($c->dumper($c->req->params->to_hash));
+    #$c->app->log->debug($c->dumper($c->req->body_params->to_hash));
+	#$c->app->log->debug($c->dumper($c->req->query_params->to_hash));
+	#$c->app->log->debug($c->dumper($c->req->params->to_hash));
 
 	my $modul = '';
 
@@ -283,7 +283,7 @@ sub do_display {
     my $num_params = keys %$params;
     
     #Tag as Post or Get (ie. create new entry or edit existing one
-    my $is_new_record = ($c->req->method() eq 'POST');
+    my $is_new_record = !defined $c->param("Selected") || $c->param("Selected") eq '';
     
     #Params are available in the hash "params" - copy to the prefix_data hash
     while (my ($key, $value) = each %{$params}) {

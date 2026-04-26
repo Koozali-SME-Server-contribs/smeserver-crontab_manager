@@ -2,7 +2,7 @@ Summary: sme server crontab maanger
 %define name smeserver-crontab_manager
 Name: %{name}
 %define version 2.4
-%define release 13
+%define release 14
 Version: %{version}
 Release: %{release}%{dist}
 License:   GPL
@@ -18,6 +18,9 @@ Requires: smeserver >= 4.1
 AutoReqProv: no
 
 %changelog
+* Sun Apr 26 2026 Brian Read <brianr@koozali.org> 2.4-14.sme
+- Sort out add command no creating entry correctly, add in extra crontab entry validation [SME: 13516]
+
 * Sat Dec 13 2025 Brian Read <brianr@koozali.org> 2.4-13.sme
 - Add SM2 panel [SME: 13360]
 
@@ -36,9 +39,8 @@ AutoReqProv: no
 * Sat Sep 07 2024 BogusDateBot
 - Eliminated rpmbuild "bogus date" warnings due to inconsistent weekday,
   by assuming the date is correct and changing the weekday.
-  Wed Sep 09 2024 --> Wed Sep 04 2024 or Mon Sep 09 2024 or Wed Sep 11 2024 or ....
 
-* Wed Sep 07 2024 Terry Fage <terry@fage.id.au> 2.4.8.sme
+* Sat Sep 07 2024 Terry Fage <terry@fage.id.au> 2.4.8.sme
 -  apply locale 2024-09-04.patch
 
 * Sat Aug 21 2021 Terry Fage <terry.fage@gmail.com> 2.4.7.sme

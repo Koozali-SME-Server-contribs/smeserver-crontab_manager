@@ -5,7 +5,7 @@
 #'cron_Save' => 'Save',
 
 'cron_EVERY_DAY' => 'Every Day',
-'cron_EVERY_DAY_LABEL' => 'Every Day',
+'cron_EVERY_DAY_LABEL' => 'Every Day Interval',
 
 'cron_DAY' => 'Day',
 'cron_DAY_LABEL' => 'Day',
@@ -28,12 +28,14 @@
 
 'cron_MINUTE_LABEL' => 'Minute',
 'cron_MINUTE' => 'Minute',
-'cron_EVERY_MINUTE_LABEL' => 'Every Minute',
+
 'cron_EVERY_MINUTE' => 'Every Minute',
+'cron_EVERY_MINUTE_LABEL' => 'Every Minute Interval',
 
 'cron_HOUR_LABEL' => 'Hour',
-'cron_EVERY_HOUR_LABEL' => 'Every Hour',
-'cron_EVERY_HOUR' => 'Every hour',
+
+'cron_EVERY_HOUR' => 'Every Hour',
+'cron_EVERY_HOUR_LABEL' => 'Every Hour Interval',
 
 #'cron_SAVE' => 'Save',
 
@@ -72,3 +74,4 @@
 'cron_NO_BLANK_ALLOWED' => 'Command cannot be blank',
 'cron_INVALID_MONTH' => 'Bad month',
 'cron_INVALID_DAY_OF_WEEK' => 'bad day of week',
+'cron_INVALID_CRON_ENTRY' => 'Proposed cron entry syntax is invalid',

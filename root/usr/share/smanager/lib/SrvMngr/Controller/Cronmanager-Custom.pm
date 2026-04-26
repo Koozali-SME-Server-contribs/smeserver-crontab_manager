@@ -171,13 +171,14 @@ sub get_display_cron_entry {
 	sub get_selected_CHANGE_ENTRY {
 		my $c             = shift;
 		my $Selected      = shift; # index of Selected row (1-based)
-		$c->app->log->info("Crontab get_selected called for task$Selected") if (defined $Selected);
-		$c->app->log->info("Crontab get_selected called for new record") if (!defined $Selected);
+		my $isnewrecord   = shift; 
+		#$c->app->log->info("Crontab get_selected called for task$Selected") if (defined $Selected);
+		#$c->app->log->info("Crontab get_selected called for new record") if (!defined $Selected);
 		#my $is_new_record = shift; # when true, return defaults for a new record
 
 		my %ret = ();
 
-		if (!defined $Selected) {
+		if ($isnewrecord) {
 			# Defaults for new record
 			%ret = (
 				min        => 'cron_EVERY_MINUTE',
@@ -192,7 +193,9 @@ sub get_display_cron_entry {
 				command    => '',
 				isnewrecord => TRUE,
 			);
-			$c->app->log->info("Created new record");
+			#Get ID for it
+			$id = $c->give_lastindex();
+			$c->app->log->info("Created data for new record - $id");
 			return %ret;
 		}
 
@@ -203,9 +206,9 @@ sub get_display_cron_entry {
 		tie %conf, 'esmith::config';
 
 		my $value = db_get_prop(\%conf, "cronmanager", "task$index") || "";
-		$c->app->log->info("$value");
+		#$c->app->log->info("$value");
 		my @cron_entry = split(/,/, $value);
-		$c->app->log->info(Dumper(\@cron_entry));
+		#$c->app->log->info(Dumper(\@cron_entry));
 
 		my $min_raw   = $cron_entry[0] // '';
 		my $hour_raw  = $cron_entry[2] // '';
@@ -217,12 +220,12 @@ sub get_display_cron_entry {
 		$ret{every_hour} = $cron_entry[3] // 'NO';
 		$ret{day}        = $day_raw  eq '*' ? 'cron_EVERY_DAY'    : $day_raw;
 		$ret{every_day}  = $cron_entry[5] // 'NO';
-		$ret{isnewrecord} = 0;
+		$ret{isnewrecord} = FALSE;
 		
 		my $month_val   = $cron_entry[6] // '';
 		my $dayweek_val = $cron_entry[7] // '';
 		
-		$c->app->log->info("Month:$month_val dayweek:$dayweek_val");
+		#$c->app->log->info("Month:$month_val dayweek:$dayweek_val");
 		
 		if (!defined $month_val || $month_val eq '' || $month_val eq '*') {
 			$ret{month} = 'cron_EVERY_MONTH';
@@ -246,7 +249,7 @@ sub get_display_cron_entry {
 		$cmd = '' unless $cmd =~ /\S/;
 		$ret{command} = $cmd;
 
-		$c->app->log->info("Ret:".Dumper(\%ret));
+		#$c->app->log->info("Ret:".Dumper(\%ret));
 
 		return %ret;
 	}
@@ -426,7 +429,14 @@ sub update_cron_table {
         $day_week2 = reverse_dayweek($day_week);
     }
     my $pr = $min.",".$every_min.",".$hour.",".$every_hour.",".$day.",".$every_day.",".$month2.",".$day_week2.",".$user.",".$command;
-    $self->app->log->info("Saving cron task$id as $pr");
+    
+    #Validate proposed entry
+	my $err = validate_cron($pr);
+	if ($err ne ""){  # ne = "not equal" for strings
+		return $err;
+	}
+	
+	$self->app->log->info("Saving cron task$id as $pr");
     
     my %conf;
     tie %conf, 'esmith::config';
@@ -482,6 +492,11 @@ sub create_one_cron_entry {
         $day_week2 = reverse_dayweek($day_week);
     }
     my $pr = $min.",".$every_min.",".$hour.",".$every_hour.",".$day.",".$every_day.",".$month2.",".$day_week2.",".$user.",".$command;
+    
+	my $err = validate_cron($pr);
+	if ($err ne ""){  # ne = "not equal" for strings
+		return $err;
+	}
 
     my $id=give_lastindex();
     
@@ -512,7 +527,7 @@ sub check_every {
     my @val=split(/_/,$to_check);
     my $ret;
     
-    if ($val[0] eq 'cron_EVERY') {
+    if ($val[0] eq 'EVERY') {
         $ret="*";
     } else {
         $ret=$to_check;
@@ -670,7 +685,7 @@ Convert numeric day of week to literal day of week
 sub convert_dayweek {
     my ($c,$day) = @_;
     my $ret;
-    $c->app->log->info("day:$day");
+    #$c->app->log->info("day:$day");
     if ($day eq '') {
         $ret="cron_EVERY_DAY_OF_WEEK";
     } else {
@@ -897,6 +912,7 @@ sub cron_weekday_options {
     ];
 }
 
+
 sub get_single_cron_entry_fields {
     my ($self, $index) = @_;
 
@@ -989,6 +1005,91 @@ sub cron_entry_description {
 		$fields->{user}         // '',
 		$selfommand,
 	);
+}
+
+my @fields;
+
+#Independant Cron entry validation - used as final check before committing to DB and crontab.
+sub validate_cron {
+    my ($cron_line) = @_;
+    #@fields = split(/\s+|,/, $cron_line);  # Split by spaces AND commas
+    @fields = split(/,/, $cron_line);  # Split by commas
+    
+    # Remove empty fields from multiple commas (,, → [])
+    #@fields = grep { $_ ne '' } @fields;
+    # and 'Yes or No'fields
+    @fields = grep { $_ ne 'YES' } @fields;
+    @fields = grep { $_ ne 'NO' } @fields;
+    
+    
+    # Need at least 6 fields (5 time + 1 command)
+	return "ERROR: Need at least 6 fields (found " . scalar(@fields) . "): " . join(",", @fields)
+			   unless @fields >= 6;
+
+    
+    # Validate only first 5 time fields
+    my @time_fields = @fields[0..4];
+    my @field_names = qw(MINUTE HOUR DOM MONTH DOW);
+    my @field_specs = (
+        { name => 'MINUTE', min => 0, max => 59 },
+        { name => 'HOUR',   min => 0, max => 23 },
+        { name => 'DOM',    min => 1, max => 31 },
+        { name => 'MONTH',  min => 1, max => 12 },
+        { name => 'DOW',    min => 0, max => 7 },
+    );
+    
+    foreach my $i (0..4) {
+        my $error = validate_cron_field($time_fields[$i], $field_specs[$i]{min}, 
+                                       $field_specs[$i]{max}, $i, $field_names[$i]);
+        return $error if $error;
+    }
+    
+    return "";
+}
+
+sub validate_cron_field {
+    my ($field, $min, $max, $field_idx, $field_name) = @_;
+    
+    my @values = split /,/, $field;
+    
+    foreach my $j (0 .. $#values) {
+        my $error = validate_single_value($values[$j], $min, $max, $field_idx, $j);
+        return $error if $error;
+    }
+    
+    return "";
+}
+
+sub validate_single_value {
+    my ($val, $min, $max, $field_idx, $val_idx) = @_;
+    
+    # Wildcard
+    return "" if $val eq '*';
+    
+    # Step: */N
+    if ($val =~ m{^\*/(\d+)$}) {
+        my $step = $1;
+        return "ERROR[FIELD $field_idx:$val_idx '$val']: step must be 1-" . ($max-$min+1) 
+               unless $step > 0 && $step <= ($max - $min + 1);
+        return "";
+    }
+    
+    # Range: N-M
+    if ($val =~ m/^(\d+)-(\d+)$/) {
+        my ($start, $end) = ($1, $2);
+        return "ERROR[FIELD $field_idx:$val_idx '$val']: range [$start-$end] out of [$min-$max]" 
+               unless $start >= $min && $end <= $max && $start <= $end;
+        return "";
+    }
+    
+    # Single number
+    if ($val =~ m/^\d+$/) {
+        return "ERROR[FIELD $field_idx:$val_idx '$val']: value out of [$min-$max]" 
+               unless $val >= $min && $val <= $max;
+        return "";
+    }
+    
+    return "ERROR[FIELD $field_idx:$val_idx '$val']: invalid syntax :". join(",", @fields);
 }
 
 1;
