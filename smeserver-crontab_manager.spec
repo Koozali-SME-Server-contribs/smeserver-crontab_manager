@@ -2,7 +2,7 @@ Summary: sme server crontab maanger
 %define name smeserver-crontab_manager
 Name: %{name}
 %define version 2.4
-%define release 14
+%define release 15
 Version: %{version}
 Release: %{release}%{dist}
 License:   GPL
@@ -18,6 +18,9 @@ Requires: smeserver >= 4.1
 AutoReqProv: no
 
 %changelog
+* Mon Jul 20 2026 Brian Read <brianr@koozali.org> 2.4-15.sme
+- Add UTF8 where needed in DB open calls [SME: 13666]
+
 * Sun Apr 26 2026 Brian Read <brianr@koozali.org> 2.4-14.sme
 - Sort out add command no creating entry correctly, add in extra crontab entry validation [SME: 13516]
 
